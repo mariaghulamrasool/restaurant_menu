@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="./style.css" />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <title>Desi Restaurant Menu</title>
+  </head>
+
+  <body>
+    <!-- Navigation -->
+        <nav>
+          <div class="logo">restaurant</div>
+
+          <label for="ham"><i class="fa-solid fa-bars"></i></label>
+          <input type="checkbox" id="ham" style="display: none" />
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#staters">Staters</a></li>
+            <li><a href="#Main_Course">Main Course</a></li>
+            <li><a href="#Desserts">Desserts</a></li>
+            <li><a href="#Drinks">Drinks</a></li>
+          </ul>
+        </nav>
+        
+    <section class="section section_1 hero_section" id="home">
+      <div class="container">
+        <div class="content">
+          <p>delicious & amazing</p>
+          <h1>Our Menu</h1>
+        </div>
+      </div>
+    </section>
+
+    <div id="cart_btn">
+      <button type="button"><a href=""><i class="fa-solid fa-cart-arrow-down"></i></a></button>
+      <p id="orderCount">0</p>
+
+      
+    </div>
+    <!-- Add to Cart -->
+    <ul
+      id="cart"
+    ></ul>
+
+
+    <section class="section section_2 staters_section staters">
+      <h2>Starter Menu</h2>
+
+      <div class="menu_container">
+        <div class="menu left">
+          <div class="box">
+            <div class="info">
+              <div class="food_image">
+                <img src="./assests/images/samosa.jpg" alt="samosa pic" />
+              </div>
+              <div class="food_desc">
+                <h3>Samosa</h3>
+                <p>
+                  Crispy pastry filled with spiced potatoes and peas, served
+                  with tamarind chutney.
+                </p>
+              </div>
+              <div class="food_price">
+                <p>PKR 120</p>
+              </div>
+            </div>
+
+            <button onclick="addToCart('Samosa', 120)">Order Online</button>
+          </div>
+
+          <div class="box">
+            <div class="info">
+              <div class="food_image">
+                <img src="./assests/images/pakora.jpg" alt="" />
+              </div>
+              <div class="food_desc">
+                <h3>Pakora</h3>
+                <p>
+                  Assorted vegetables dipped in gram flour batter and deep-fried
+                  until golden.
+                </p>
+              </div>
+              <div class="food_price">
+                <p>PKR 150</p>
+              </div>
+            </div>
+
+            <button onclick="addToCart('Pakora', 150)">Order Online</button>
+          </div>
+
+          <div class="box">
+            <div class="info">
+              <div class="food_image">
+                <img src="./assests/images/Seekh_Kebab.jpg" alt="seekh kebab" />
+              </div>
+              <div class="food_desc">
+                <h3>Seekh Kebab</h3>
+                <p>
+                  Seekh Kebab tastes smoky, juicy, and mildly spicy with rich,
+                  aromatic flavors from grilled minced meat and traditional
+                  spices.
+                </p>
+              </div>
+              <div class="food_price">
+                <p>PKR 300</p>
+              </div>
+            </div>
+            <button onclick="addToCart('Seekh Kebab', 300)">
+              Order Online
+            </button>
+          </div>
+        </div>
+
+        <div class="menu right">
+          <div class="box">
+            <div class="info">
+              <div class="food_image">
+                <img src="./assests/images/Chana_Chaat.jpg" alt="Chana Chaat" />
+              </div>
+              <div class="food_desc">
+                <h3>Chana Chaat</h3>
+                <p>
+                  Spiced chickpeas mixed with onions, tomatoes, coriander, and
+                  tangy chutney.
+                </p>
+              </div>
+              <div class="food_price">
+                <p>PKR 200</p>
+              </div>
+            </div>
+
+            <button onclick="addToCart('Chana Chaat', 200)">
+              Order Online
+            </button>
+          </div>
+
+          <div class="box">
+            <div class="info">
+              <div class="food_image">
+                <img src="./assests/images/Aloo_Tikki.jpg" alt="Aloo Tikki" />
+              </div>
+              <div class="food_desc">
+                <h3>Aloo Tikki</h3>
+                <p>Pan-fried spicy potato patties served with chutney.</p>
+              </div>
+              <div class="food_price">
+                <p>PKR 150</p>
+              </div>
+            </div>
+            <button onclick="addToCart('Aloo Tikki', 150)">Order Online</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main course -->
+    <section class="section section_3 " id="Main_Course">
+      <h2>Main Course Menu</h2>
+
+      <div class="menu_container">
+        <div class="menu left">
+          <div class="box">
+            <div class="info">
+              <div class="food_image">
+                <img
+                  src="./assests/images/chicken_biryani.jpg"
+                  alt="Chicken Biryani pic"
+                />
+              </div>
+              <div class="food_desc">
+                <h3>Chicken Biryani</h3>
+                <p>
+                  flavorful dish of basmati rice layered with marinated chicken
+                  and aromatic spices.
+                </p>
+              </div>
+              <div class="food_price">
+                <p>PKR 250</p>
+              </div>
+            </div>
+
+            <button onclick="addToCart('Chicken Biryani', 250)">
+              Order Online
+            </button>
+          </div>
+
+          <div class="box">
+            <div class="info">
+              <div class="food_image">
+                <img src="./assests/images/haleem.jpg" alt="haleem" />
+              </div>
+              <div class="food_desc">
+                <h3>Haleem</h3>
+                <p>
+                  a thick, slow-cooked stew made with meat, lentils, and wheat,
+                  simmered until smooth and flavorful.
+                </p>
+              </div>
+              <div class="food_price">
+                <p>PKR 200</p>
+              </div>
+            </div>
+
+            <button onclick="addToCart('Haleem', 200)">Order Online</button>
+          </div>
+
+          <div class="box">
+            <div class="info">
+              <div class="food_image">
+                <img src="./assests/images/Beef_Korma.jpg" alt="Beef Korma" />
+              </div>
+              <div class="food_desc">
+                <h3>Beef Korma</h3>
+                <p>
+                  creamy curry made with tender beef, yogurt, and a blend of
+                  aromatic spices.
+                </p>
+              </div>
+              <div class="food_price">
+                <p>PKR 300</p>
+              </div>
+            </div>
+
+            <button onclick="addToCart('Beef Korma', 300)">Order Online</button>
+          </div>
+        </div>
+
+        <div class="menu right">
+          <div class="box">
+            <div class="info">
+              <div class="food_image">
+                <img src="./assests/images/Chapli_Kebab_with_Roti.jpg" alt="" />
+              </div>
+              <div class="food_desc">
+                <h3>Chapli Kebab + Roti</h3>
+                <p>
+                  a spiced, flattened minced meat patty, crispy on the outside
+                  and juicy inside, served hot with roti.
+                </p>
+              </div>
+              <div class="food_price">
+                <p>Rs 500</p>
+              </div>
+            </div>
+
+            <button onclick="addToCart('Chapli Kebab + Roti', 500)">
+              Order Online
+            </button>
+          </div>
+
+          <div class="box">
+            <div class="info">
+              <div class="food_image">
+                <img
+                  src="./assests/images/Karahi Chicken.jpg"
+                  alt="Karahi Chicken"
+                />
+              </div>
+              <div class="food_desc">
+                <h3>Karahi Chicken</h3>
+                <p>
+                  spicy, flavorful chicken curry cooked in a karahi, with
+                  tomatoes, green chilies, and aromatic spices.
+                </p>
+              </div>
+              <div class="food_price">
+                <p>PKR 350</p>
+              </div>
+            </div>
+
+            <button onclick="addToCart('Karahi Chicken', 350)">
+              Order Online
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Desert -->
+    <section class="section section_2 " id="Desserts">
+      <h2>Desserts Menu</h2>
+
+      <div class="menu_container">
+        <div class="menu left">
+          <div class="box">
+            <div class="info">
+              <div class="food_image">
+                <img src="./assests/images/Ras_Malai.jpg" alt="Ras Malai" />
+              </div>
+              <div class="food_desc">
+                <h3>Ras Malai</h3>
+                <p>
+                  a soft, spongy dessert made from paneer (cheese) balls soaked
+                  in sweet, creamy, cardamom-flavored milk.
+                </p>
+              </div>
+              <div class="food_price"><p>Rs 100</p></div>
+            </div>
+
+            <button onclick="addToCart('Ras Malai', 100)">Order Online</button>
+          </div>
+
+          <div class="box">
+            <div class="info">
+              <div class="food_image">
+                <img src="./assests/images/Jalebi.jpg" alt="Jalebi" />
+              </div>
+              <div class="food_desc">
+                <h3>Jalebi</h3>
+                <p>
+                  a crispy, spiral-shaped sweet soaked in sugar syrup, loved for
+                  its crunchy exterior and juicy, syrupy interior.
+                </p>
+              </div>
+              <div class="food_price"><p>Rs 100</p></div>
+            </div>
+
+            <button onclick="addToCart('Jalebi', 100)">Order Online</button>
+          </div>
+
+          <div class="box">
+            <div class="info">
+              <div class="food_image">
+                <img src="./assests/images/Kheer.jpg" alt="Kheer" />
+              </div>
+              <div class="food_desc">
+                <h3>Kheer</h3>
+                <p>
+                  a creamy rice pudding made with milk, sugar, and flavored with
+                  cardamom, saffron, and nuts.
+                </p>
+              </div>
+              <div class="food_price"><p>Rs 150</p></div>
+            </div>
+
+            <button onclick="addToCart('Kheer', 150)">Order Online</button>
+          </div>
+        </div>
+
+        <div class="menu right">
+          <div class="box">
+            <div class="info">
+              <div class="food_image">
+                <img src="./assests/images/Firni.jpg" alt="Firni" />
+              </div>
+              <div class="food_desc">
+                <h3>Firni</h3>
+                <p>
+                  a smooth, creamy rice pudding flavored with cardamom and
+                  saffron, often garnished with nuts.
+                </p>
+              </div>
+              <div class="food_price"><p>Rs 200</p></div>
+            </div>
+
+            <button onclick="addToCart('Firni', 200)">Order Online</button>
+          </div>
+
+          <div class="box">
+            <div class="info">
+              <div class="food_image">
+                <img src="./assests/images/Gulab_Jamun.jpg" alt="Gulab Jamun" />
+              </div>
+              <div class="food_desc">
+                <h3>Gulab Jamun</h3>
+                <p>
+                  soft, deep-fried milk-based dumplings soaked in sweet
+                  rose-flavored sugar syrup.
+                </p>
+              </div>
+              <div class="food_price">
+                <p>Rs 400</p>
+              </div>
+            </div>
+
+            <button onclick="addToCart('Firni', 200)">Order Online</button>
+          </div>
+
+          <div class="box">
+            <div class="info">
+              <div class="food_image">
+                <img
+                  src="./assests/images/Kulfi_Falooda.jpg"
+                  alt="Kulfi Falooda"
+                />
+              </div>
+              <div class="food_desc">
+                <h3>Kulfi Falooda</h3>
+                <p>
+                  a rich, creamy Indian-style ice cream served with sweet
+                  vermicelli, rose syrup, and chilled milk.
+                </p>
+              </div>
+              <div class="food_price">
+                <p>Rs 200</p>
+              </div>
+            </div>
+
+            <button onclick="addToCart('Kulfi Falooda', 200)">
+              Order Online
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Drinks -->
+    <section class="section section_2 " id="Drinks">
+      <h2>Drinks Menu</h2>
+
+      <div class="menu_container">
+        <div class="menu left">
+          <div class="box">
+            <div class="info">
+              <div class="food_image">
+                <img src="./assests/images/Sattu_Drink.jpg" alt="" />
+              </div>
+              <div class="food_desc">
+                <h3>Sattu Drink</h3>
+                <p>
+                  Healthy and energizing drink made from roasted gram flour,
+                  chilled water, and light seasoning.
+                </p>
+              </div>
+              <div class="food_price">
+                <p>Rs 200</p>
+              </div>
+            </div>
+
+            <button onclick="addToCart('Sattu Drink', 200)">
+              Order Online
+            </button>
+          </div>
+
+          <div class="box">
+            <div class="info">
+              <div class="food_image">
+                <img src="./assests/images/Rooh_Afza_Sharbat.jpg" alt="" />
+              </div>
+              <div class="food_desc">
+                <h3>Rooh Afza Sharbat</h3>
+                <p>
+                  Refreshing sweet drink made with Rooh Afza syrup, chilled
+                  water, and ice for a cooling experience.
+                </p>
+              </div>
+              <div class="food_price">
+                <p>Rs 180</p>
+              </div>
+            </div>
+
+            <button onclick="addToCart('Rooh Afza Sharbat', 180)">
+              Order Online
+            </button>
+          </div>
+
+          <div class="box">
+            <div class="info">
+              <div class="food_image">
+                <img src="./assests/images/chai.jpg" alt="" />
+              </div>
+              <div class="food_desc">
+                <h3>Chai</h3>
+                <p>
+                  Traditional Pakistani milk tea brewed with tea leaves, milk,
+                  and sugar for a rich, comforting flavor.
+                </p>
+              </div>
+              <div class="food_price">
+                <p>Rs 120</p>
+              </div>
+            </div>
+
+            <button onclick="addToCart('Chai', 120)">Order Online</button>
+          </div>
+        </div>
+
+        <div class="menu right">
+          <div class="box">
+            <div class="info">
+              <div class="food_image">
+                <img src="./assests/images/Kahwa.jpg" alt="" />
+              </div>
+              <div class="food_desc">
+                <h3>Kahwa</h3>
+                <p>
+                  Aromatic green tea infused with cardamom and traditional
+                  spices for a soothing taste.
+                </p>
+              </div>
+              <div class="food_price">
+                <p>Rs 220</p>
+              </div>
+            </div>
+
+            <button onclick="addToCart('Kahwa', 220)">Order Online</button>
+          </div>
+
+          <div class="box">
+            <div class="info">
+              <div class="food_image">
+                <img src="./assests/images/Mint_Margarita.jpg" alt="" />
+              </div>
+              <div class="food_desc">
+                <h3>Mint Margarita</h3>
+                <p>
+                  Cool and tangy blend of fresh mint, lemon, and ice for a
+                  refreshing summer drink.
+                </p>
+              </div>
+              <div class="food_price">
+                <p>Rs 250</p>
+              </div>
+            </div>
+            <button onclick="addToCart('Mint Margarita', 250)">
+              Order Online
+            </button>
+          </div>
+
+          <div class="box">
+            <div class="info">
+              <div class="food_image">
+                <img src="./assests/images/Lassi.jpg" alt="" />
+              </div>
+              <div class="food_desc">
+                <h3>Lassi</h3>
+                <p>
+                  Creamy yogurt-based drink served sweet or salty, perfect for
+                  cooling and refreshment.
+                </p>
+              </div>
+              <div class="food_price">
+                <p>Rs 200</p>
+              </div>
+            </div>
+            <button onclick="addToCart('Lassi', 200)">Order Online</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+
+  <footer class="footer">
+  <p>&copy; 2026 Desi Restaurant. All Rights Reserved.</p>
+  <div class="footer-links">
+    <a href="#">Privacy Policy</a>
+    <a href="#">Terms of Service</a>
+    <a href="#">Contact</a>
+  </div>
+</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
